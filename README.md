@@ -22,7 +22,7 @@ Database design, ETL, data quality and analytical reporting.
 
 | Project | Focus |
 | --- | --- |
-| [MUHAYYA](https://ajwanturki.github.io/projects/wheelchair-accessibility.html) | AI and wheelchair accessibility · In development |
+| **MUHAYYA** · [Case Study](https://ajwanturki.github.io/projects/wheelchair-accessibility.html) · [Live Demo](https://muhayya-ai.github.io/) · [Repository](https://github.com/ajwanturki/muhayya) | AI and wheelchair accessibility · In development |
 | [Bishiri HR System](https://github.com/ajwanturki/bishiri-hr-system) | Data engineering, ETL and HR analytics |
 | [ReVision](https://github.com/ajwanturki/revision) | Computer vision and material classification |
 | [Student Mental Health](https://github.com/ajwanturki/student-mental-health-analytics) | Statistical analysis and machine learning |
