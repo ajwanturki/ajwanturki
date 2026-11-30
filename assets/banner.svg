@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300"><rect width="1200" height="300" rx="8" fill="#15273f"/><path d="M65 50H1135M65 250H1135" stroke="#8094ad" stroke-width="1"/><text x="600" y="95" text-anchor="middle" fill="#dce5ef" font-family="Arial,sans-serif" font-size="19" letter-spacing="4">DATA SCIENCE &amp; ENGINEERING</text><text x="600" y="168" text-anchor="middle" fill="white" font-family="Georgia,serif" font-size="65">AJWAN TURKI</text><text x="600" y="215" text-anchor="middle" fill="#dce5ef" font-family="Georgia,serif" font-style="italic" font-size="24">Here, ideas take shape.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg"
+width="1200" height="280" viewBox="0 0 1200 280">
+
+<rect width="1200" height="280" fill="#FFFFFF"/>
+
+<text x="600" y="105"
+text-anchor="middle"
+fill="#202B39"
+font-family="Georgia,serif"
+font-size="68">Ajwan Turki</text>
+
+<text x="600" y="155"
+text-anchor="middle"
+fill="#202B39"
+font-family="Arial,sans-serif"
+font-size="19"
+letter-spacing="4">DATA SCIENCE &amp; ENGINEERING</text>
+
+<text x="600" y="218"
+text-anchor="middle"
+fill="#646B75"
+font-family="Georgia,serif"
+font-style="italic"
+font-size="25">Here, ideas take shape.</text>
+
+</svg>
