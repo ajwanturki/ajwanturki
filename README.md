@@ -23,12 +23,14 @@ Database design, ETL, data quality and analytical reporting.
 | Project | Focus |
 | --- | --- |
 | **MUHAYYA** · [Case Study](https://ajwanturki.github.io/projects/wheelchair-accessibility.html) · [Live Demo](https://muhayya-ai.github.io/) · [Repository](https://github.com/ajwanturki/muhayya) | AI and wheelchair accessibility · In development |
+| **Urban Pulse** · [Case Study](https://ajwanturki.github.io/projects/urban-pulse.html) · [Live Demo](https://urban-pulse-sa.github.io/) · [Repository](https://github.com/urban-pulse-sa/urban-pulse-sa.github.io) | Geospatial analysis, data engineering and interactive visualization |
 | [Bishiri HR System](https://github.com/ajwanturki/bishiri-hr-system) | Data engineering, ETL and HR analytics |
+| [SafePath](https://github.com/ajwanturki/safepath) | Accessible emergency guidance system design |
 | [ReVision](https://github.com/ajwanturki/revision) | Computer vision and material classification |
 | [Student Mental Health](https://github.com/ajwanturki/student-mental-health-analytics) | Statistical analysis and machine learning |
-| [Beyond Grades](https://github.com/ajwanturki/beyond-grades) | Data visualization and Tableau |
-| [SafePath](https://github.com/ajwanturki/safepath) | Accessible emergency guidance system design |
 | [Book a Flight](https://github.com/ajwanturki/book-a-flight) | Relational database design and SQL |
+| [Beyond Grades](https://github.com/ajwanturki/beyond-grades) | Data visualization and Tableau |
+
 
 ---
 
