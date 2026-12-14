@@ -24,6 +24,7 @@ Database design, ETL, data quality and analytical reporting.
 | --- | --- |
 | **MUHAYYA** · [Case Study](https://ajwanturki.github.io/projects/wheelchair-accessibility.html) · [Live Demo](https://muhayya-ai.github.io/) · [Repository](https://github.com/ajwanturki/muhayya) | AI and wheelchair accessibility · In development |
 | **Urban Pulse** · [Case Study](https://ajwanturki.github.io/projects/urban-pulse.html) · [Live Demo](https://urban-pulse-sa.github.io/) · [Repository](https://github.com/urban-pulse-sa/urban-pulse-sa.github.io) | Geospatial analysis, data engineering and interactive visualization |
+| **Mansha** · [Case Study](https://ajwanturki.github.io/projects/mansha.html) · [Live Demo](https://mansha-sa.github.io/) · [Repository](https://github.com/mansha-sa/mansha-sa.github.io) | Data engineering, data quality analysis and OCR |
 | [Bishiri HR System](https://github.com/ajwanturki/bishiri-hr-system) | Data engineering, ETL and HR analytics |
 | [SafePath](https://github.com/ajwanturki/safepath) | Accessible emergency guidance system design |
 | [ReVision](https://github.com/ajwanturki/revision) | Computer vision and material classification |
